@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Acosta Sneakers</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            overflow: hidden;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            float: left;
+            display: block;
+            color: #fff;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background-color: #575757;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .product {
+            background: #fff;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+        }
+
+        .product img {
+            width: 200px;
+            height: auto;
+            border-radius: 5px;
+            margin-right: 20px;
+        }
+
+        .product-description {
+            max-width: 600px;
+        }
+
+        footer {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .contact {
+            margin-top: 10px;
+        }
+
+        a {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        section {
+            scroll-margin-top: 80px; /* Prevents content being hidden under sticky nav */
+        }
+    </style>
+</head>
+<body>
+
+    <header id="home">
+        <h1>Acosta Sneakers</h1>
+        <p>Step into Style & Comfort</p>
+    </header>
+
+    <nav>
+        <a href="#home.html">Home</a>
+        <a href="#products.html">Products</a>
+        <a href="#about.html">About Us</a>
+        <a href="#contact.html">Contact</a>
+    </nav>
+
+    <div class="content">
+        <section id="products">
+            <h2>Our Products</h2>
+            <p>Explore our latest sneaker collections below:</p>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1600180758890-6fc71c94dc6f?auto=format&fit=crop&w=600&q=80" alt="Acosta Air Max">
+                <div class="product-description">
